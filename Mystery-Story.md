@@ -1,0 +1,1 @@
+You wake up in a room filled with mystery. The walls are also covered in what seems like mystery.  What will you discover in this place do you dare to find?
