@@ -1,6 +1,5 @@
-You wake up in a room filled with mystery. The walls are also covered in what seems like mystery.  What will you discover in this place do you dare to find out?
+You wake up in a room filled with mystery. The walls are also covered in what seems like mystery.  What will you discover in this place do you dare to find out?. The Mystery game is a narratively driven game where the user thinks they have control over what will happen but the outcomes are already predetermined. Its the story that drives it forward and is only interrupted by the times the game prompts the user to answer a question.
 
-
-Current issues: Random questions repeating, Do do not know how to relate the index of the questions to the answers. 
+Current issues: Random questions only work for the first time after that I can not access them in another state. 
 
 Future Expansions/Goals: Implementing health bar, adding some sort of score and timer to make the game more difficult.
