@@ -3,3 +3,6 @@ You wake up in a room filled with mystery. The walls are also covered in what se
 Current issues: Random questions only work for the first time after that I can not access them in another state. 
 
 Future Expansions/Goals: Implementing health bar, adding some sort of score and timer to make the game more difficult.
+
+
+[Mystery game ](https://github.com/TMsosa/MTEC-2280/blob/master/mystery_game%20(2).py)
