@@ -2,6 +2,8 @@ You wake up in a room filled with mystery. The walls are also covered in what se
 
 Future Expansions/Goals: Implementing health bar, adding some sort of score and timer to make the game more difficult.
 
+Parts:Arduino uno, breadboard, speaker, computer and python3
+
 [Mystery code ](https://github.com/TMsosa/MTEC-2280/blob/master/mystery_game.py)
 
 ![Speaker controlling sound setup](https://github.com/TMsosa/MTEC-2280/blob/master/Speaker.JPG)
