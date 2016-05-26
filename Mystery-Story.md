@@ -6,6 +6,8 @@ Parts:Arduino uno, breadboard, speaker, computer and python3
 
 [Mystery code ](https://github.com/TMsosa/MTEC-2280/blob/master/mystery_game.py)
 
+[Game sound ](https://github.com/TMsosa/MTEC-2280/blob/master/Sounds_for_the_game_.ino)
+
 ![Speaker controlling sound setup](https://github.com/TMsosa/MTEC-2280/blob/master/Speaker.JPG)
 
 ![Screen shot of game](https://github.com/TMsosa/MTEC-2280/blob/master/mysterygame.png)
